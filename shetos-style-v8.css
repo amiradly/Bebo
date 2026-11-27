@@ -3,8 +3,7 @@ background-image: url('AMIR.ADLY.png');
 
     background-position: center;
     background-size: contain;
-    background-attachment: fixed;
-    background-repeat: no-repeat;
+background-size: cover;
     background-color: #24272b;
     color: white;
     text-align: center;
