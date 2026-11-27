@@ -1,9 +1,9 @@
 html {
-background-image: url('AMIR.ADLY.png');
-
-    background-position: center;
-    background-size: contain;
-background-size: cover;
+    background-image: url('AMIR.ADLY.png');
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
     background-color: #24272b;
     color: white;
     text-align: center;
