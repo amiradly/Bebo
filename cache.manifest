@@ -1,0 +1,8 @@
+CACHE MANIFEST
+# AMIR homepage cache version 2026-12-08-b1
+CACHE:
+index.html
+amir-background.jpg
+
+NETWORK:
+*
